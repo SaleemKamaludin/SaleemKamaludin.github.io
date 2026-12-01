@@ -21,7 +21,7 @@ Use the links below to navigate through the modules and resources.
 
 ## Additional Resources
 
-- [Tutorial Sheets](./tutorials/)
+- [Practice Questions](./tutorials/)
 - [Exams](./exams/)
 - [Worked Solutions](./solutions/)
 
