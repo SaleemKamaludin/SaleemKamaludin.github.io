@@ -28,7 +28,6 @@ title: "Math Clinic"
 
 # Math Clinic
 
-A short refresher/bridging clinic for incoming students.
 
 
 ## Sessions
