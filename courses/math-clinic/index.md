@@ -30,9 +30,6 @@ title: "Math Clinic"
 
 A short refresher/bridging clinic for incoming students.
 
-## What you'll find 
-- **Sessions** — slide decks and notes  
-- **Worksheets** — practice sets with solutions  
 
 ## Sessions
 - [Session 1: Percentages](/courses/math-clinic/sessions/session-01/)
