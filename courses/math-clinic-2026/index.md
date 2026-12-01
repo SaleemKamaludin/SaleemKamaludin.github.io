@@ -50,7 +50,6 @@ permalink: /courses/math-clinic-2026/
   </div>
   <div>
     <h2 class="hero-title" style="margin:0;">Math Clinic 2026 <span class="badge">January</span></h2>
-    <p class="hero-sub">A short refresher / bridging clinic for incoming students.</p>
   </div>
 </div>
 
