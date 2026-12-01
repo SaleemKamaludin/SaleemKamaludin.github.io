@@ -22,7 +22,7 @@ Use the links below to navigate through the modules and resources.
 ## Additional Resources
 
 - [Practice Questions](./tutorials/)
-- [Exams](./exams/)
+- [Past Exams](./exams/)
 - [Worked Solutions](./solutions/)
 
 ---
