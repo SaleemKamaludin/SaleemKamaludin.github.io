@@ -23,7 +23,16 @@ Use the links below to navigate through the modules and resources.
 
 - [Practice Questions](./tutorials/)
 - [Past Exams](./exams/)
-- [Worked Solutions](./solutions/)
+- [Worked Solutions](./solutions/)
+
+<p style="margin: 0.8rem 0 1rem 1.6rem;">
+  <a class="btn"
+     href="{{ '/cape/pure-math/unit-1/past-paper-solutions/' | relative_url }}"
+     style="display:inline-block; padding:0.5rem 0.9rem; border:1px solid #2563eb; border-radius:6px; font-weight:600; text-decoration:none;">
+    Past Paper Solutions
+  </a>
+</p>
+
 
 ---
 
