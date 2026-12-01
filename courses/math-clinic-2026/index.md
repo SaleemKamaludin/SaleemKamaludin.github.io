@@ -53,15 +53,6 @@ permalink: /courses/math-clinic-2026/
   </div>
 </div>
 
-
-
-
-
-## What this clinic covers
-- Core arithmetic and algebra refreshers  
-- Structured practice with full solutions  
-
----
 ## Notes 
 <div class="session-buttons">
   <a class="btn" href="{{ '/courses/math-clinic-2026/handouts/Math Clinic January 2026_V_1.pdf' | relative_url }}">
