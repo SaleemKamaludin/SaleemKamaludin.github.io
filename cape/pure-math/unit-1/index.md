@@ -6,7 +6,6 @@ title: CAPE Pure Mathematics Unit 1
 # CAPE Pure Mathematics — Unit 1
 
 
-Use the links below to navigate through the modules and resources.
 
 ---
 
