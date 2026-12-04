@@ -5,7 +5,6 @@ title: CAPE Pure Mathematics Unit 2
 
 # CAPE Pure Mathematics — Unit 2
 
-This section contains all materials for **Unit 2** of CAPE Pure Mathematics.
 
 Use the links below to navigate through the modules and resources.
 
