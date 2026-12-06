@@ -1,5 +1,4 @@
----
-layout: default
+- <a href="{{ '/courses/graduate/topology/' | relative_url }}">Topology</a> — Introduction to topology for graduate students: open and closed sets, continuity, compactness, connectedness, and metric spaces.out: default
 title: Courses
 permalink: /courses/
 ---
