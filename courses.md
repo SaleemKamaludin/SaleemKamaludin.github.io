@@ -1,4 +1,5 @@
-- <a href="{{ '/courses/graduate/advanced-discrete-mathematics/' | relative_url }}">Advanced Discrete Mathematics (F-Polynomials of Graphs)</a> — Generating functions, recurrence relations, graph polynomials, matching polynomials, circuit polynomials, and advanced enumerative combinatorics./graduate/topology/' | relative_url }}">Topology</a> — Introduction to topology for graduate students: open and closed sets, continuity, compactness, connectedness, and metric spaces.out: default
+---
+layout: default
 title: Courses
 permalink: /courses/
 ---
