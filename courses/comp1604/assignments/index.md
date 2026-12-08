@@ -8,6 +8,5 @@ permalink: /courses/comp1604/assignments/
 
 > Submit as a single PDF (Handwritten solutions **ONLY**). No late assignments are accepted.
 
-- **A4:** Counting — 
 **Office Hours:** Tuesdays 2–3 PM (Eng Bldg) and by appointment.  
 **Late Policy:** − 0% , no credit unless documented circumstance.
