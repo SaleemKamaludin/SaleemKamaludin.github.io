@@ -8,7 +8,6 @@ permalink: /courses/comp1604/assignments/
 
 > Submit as a single PDF (Handwritten solutions **ONLY**). No late assignments are accepted.
 
-- **A1:** Logic & Truth Tables — 
 - **A2:** Sets, Functions & Relations — 
 - **A3:** Induction — 
 - **A4:** Counting — 
