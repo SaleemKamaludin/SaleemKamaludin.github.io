@@ -6,5 +6,4 @@ permalink: /courses/comp1604/solutions/
 
 # Solutions
 
-Solutions will appear after deadlines.
 
