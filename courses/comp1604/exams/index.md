@@ -8,4 +8,4 @@ permalink: /courses/comp1604/exams/
 
 - **Midterm details** — date/time TBA  
 - **Final exam** — Registrar’s schedule  
-- **Practice pack:** Logic → Induction → Counting (PDFs coming)
+- **Practice pack:** Logic → Induction
