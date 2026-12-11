@@ -7,4 +7,3 @@ permalink: /courses/comp1604/exams/
 # Exams & Practice
 
 - **Midterm details** — date/time TBA  
-- **Final exam**  
