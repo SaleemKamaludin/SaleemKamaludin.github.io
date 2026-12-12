@@ -8,5 +8,5 @@ permalink: /courses/comp1604/assignments/
 
 Submit as a single PDF (Handwritten solutions **ONLY**). No late assignments are accepted.
 
-**Office Hours:**  
+**Office Hours:**   Please email me to arrange an appointment.
 **Late Policy:** − 0% , no credit unless documented circumstance.
