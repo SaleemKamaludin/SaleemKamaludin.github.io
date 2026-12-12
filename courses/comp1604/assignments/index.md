@@ -6,7 +6,7 @@ permalink: /courses/comp1604/assignments/
 
 # Assignments
 
-> Submit as a single PDF (Handwritten solutions **ONLY**). No late assignments are accepted.
+Submit as a single PDF (Handwritten solutions **ONLY**). No late assignments are accepted.
 
 **Office Hours:** Tuesdays 2–3 PM.  
 **Late Policy:** − 0% , no credit unless documented circumstance.
