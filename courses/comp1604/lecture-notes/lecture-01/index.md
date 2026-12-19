@@ -1897,6 +1897,81 @@ used in deductive reasoning.
 
 
 
+<!-- COMP1604-REMARK-EXAMPLE-STYLING -->
+<style>
+  /* Consistent card appearance */
+  #rem-generalization-illustration,
+  #ex-specialization {
+    display: block;
+    border: 1px solid rgba(150, 160, 175, 0.28);
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+    margin: 1rem 0 1.25rem;
+    background: transparent;
+    color: inherit;
+  }
+
+  /* Card headings */
+  #rem-generalization-illustration .remark__header,
+  #ex-specialization .example__header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 0.85rem;
+  }
+
+  /* Remark and Example badges */
+  #rem-generalization-illustration .remark__label,
+  #ex-specialization .example__label {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 400;
+    line-height: 1.4;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid rgba(150, 160, 175, 0.28);
+    border-radius: 999px;
+    color: inherit;
+    opacity: 0.85;
+    white-space: nowrap;
+  }
+
+  /* Bold titles */
+  #rem-generalization-illustration .remark__title,
+  #ex-specialization .example__title {
+    font-size: 1rem;
+    font-weight: 650;
+    line-height: 1.5;
+    color: inherit;
+  }
+
+  /* Body spacing */
+  #rem-generalization-illustration .remark__body,
+  #ex-specialization .example__body {
+    line-height: 1.65;
+  }
+
+  #rem-generalization-illustration .remark__body p:first-child,
+  #ex-specialization .example__body p:first-child {
+    margin-top: 0;
+  }
+
+  #rem-generalization-illustration .remark__body p:last-child,
+  #ex-specialization .example__body p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Mathematics within the cards */
+  #rem-generalization-illustration .math-block,
+  #ex-specialization .math-block {
+    margin: 0.8rem 0;
+    padding: 0.8rem 1rem;
+    border: 1px dashed rgba(150, 160, 175, 0.24);
+    border-radius: 8px;
+    overflow-x: auto;
+  }
+</style>
+
 <section class="remark" id="rem-generalization-illustration" aria-labelledby="rem-title-generalization-illustration">
   <div class="remark__header">
     <span class="remark__label">Remark</span>
