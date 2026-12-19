@@ -1544,7 +1544,8 @@ It is instructive to verify that modus ponens is a valid argument form. Doing so
 
 
 
-  <li>
+  </li>
+<li>
   <p style="margin:.35rem 0;">
  If \(870{,}232\) is divisible by \(6\), then it is divisible by \(3\).<br>
           \(870{,}232\) is not divisible by \(3\).
@@ -1570,7 +1571,9 @@ It is instructive to verify that modus ponens is a valid argument form. Doing so
 
 
 
-  <hr class="divider" />
+    </ol>
+  </div>
+<hr class="divider" />
   <!-- Solution -->
   <div class="box">
    <div class="box-header">
@@ -1683,6 +1686,8 @@ It is instructive to verify that modus ponens is a valid argument form. Doing so
 
 
 
+
+</section>
 <section class="notes-block" id="rules-of-inference">
   <style>
     /* Minimal, drop-in styling scoped to this section */
