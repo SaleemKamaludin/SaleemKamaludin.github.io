@@ -1980,7 +1980,7 @@ used in deductive reasoning.
 <section class="remark" id="rem-generalization-illustration" aria-labelledby="rem-title-generalization-illustration">
   <div class="remark__header">
     <span class="remark__label">Remark</span>
-    <span class="remark__title" id="rem-title-generalization-illustration">Illustration of generalization</span>
+    <span class="remark__title" id="rem-title-generalization-illustration">Counting the Upperclassmen</span>
   </div>
 
   <div class="remark__body">
