@@ -967,7 +967,7 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
    <div class="math-block" aria-label="Modus ponens form">
       <p style="margin:0;">\(p \to q\)</p>
       <p style="margin:0;">\(p\)</p>
-      <p style="margin:0; font-weight:650;">∴ \(q.\)</p>
+      <p style="margin:0; font-weight:650;">∴ \(q\)</p>
     </div>
   </div>
 
