@@ -124,7 +124,7 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
 
 
 
-    <div class="form" aria-label="Abstract form">
+    <div class="form" aria-label="Abstract form" style="display:grid; grid-template-columns:max-content; justify-content:center; text-align:left;">
       <div class="line">\(p \to q\)</div>
       <div class="line">\(p\)</div>
       <div class="line">∴ \(q\)</div>
