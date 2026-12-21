@@ -206,7 +206,7 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
 
 
 
-<h4 class="subsubhead">Key terminology</h4>
+<h4 class="subsubhead">Arguments and Logical Validity</h4>
 
 
 
@@ -465,7 +465,7 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
     #key-terminology .box p:first-of-type{ margin-top:0; }
   </style>
 
-  <h4 class="subsubhead">Key terminology</h4>
+  <h4 class="subsubhead">Arguments and Logical Validity</h4>
 
 
   <div class="box" id="def-argument-premise-conclusion">
