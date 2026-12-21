@@ -2080,10 +2080,9 @@ Knowing that an upperclassman is either a junior or a senior, you add Anton to y
 
  \begin{array}{ll}  \text{(a)} & p \wedge q \\[4pt]
   & \therefore \ p
-\end{array}
 
+\\[18pt]
 
- \begin{array}{ll}
 \text{(b)} & p \wedge q \\[4pt]
  & \therefore\ q
  \end{array}
