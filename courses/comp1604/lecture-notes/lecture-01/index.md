@@ -138,7 +138,7 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
 
 
 
- <p style="margin:.75rem 0 .5rem;">This argument has the abstract form</p>
+ <p style="margin:.75rem 0 .5rem;">Let \(p\) represent the statement “Socrates is a man” and \(q\) represent the statement “Socrates is mortal”. The first premise is \(p\to q\), the second premise is \(p\), and the conclusion is \(q\). Thus, the argument has the abstract form</p>
 
 
 
