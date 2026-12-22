@@ -1,3 +1,23 @@
+<!-- SOCRATES-INFERENCE-RULE -->
+<style>
+#valid-invalid-arguments
+.form[aria-label="Abstract form"] .line:last-child {
+    position: relative;
+    margin-top: 0.8rem;
+    padding-top: 0.7rem;
+}
+
+#valid-invalid-arguments
+.form[aria-label="Abstract form"] .line:last-child::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 190px;
+    border-top: 1.5px solid currentColor;
+}
+</style>
 ---
 layout: default
 title: "COMP 1604 — Lecture 1: Logic (Statements & Truth Tables)"
