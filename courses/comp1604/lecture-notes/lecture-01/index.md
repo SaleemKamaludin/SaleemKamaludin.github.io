@@ -1,3 +1,9 @@
+---
+layout: default
+title: "COMP 1604 — Lecture 1: Logic (Statements & Truth Tables)"
+permalink: /courses/comp1604/lecture-notes/lecture-01/
+---
+
 <!-- SOCRATES-INFERENCE-RULE -->
 <style>
 #valid-invalid-arguments
@@ -18,11 +24,6 @@
     border-top: 1.5px solid currentColor;
 }
 </style>
----
-layout: default
-title: "COMP 1604 — Lecture 1: Logic (Statements & Truth Tables)"
-permalink: /courses/comp1604/lecture-notes/lecture-01/
----
 
 # COMP 1604 — Lecture 1: Logic (Statements & Truth Tables)
 <section class="notes-block" id="valid-invalid-arguments">
