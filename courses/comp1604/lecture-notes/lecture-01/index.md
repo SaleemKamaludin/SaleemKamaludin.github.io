@@ -237,7 +237,7 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
 
   <div class="box" id="def-argument-premise-conclusion">
     <div class="box-header">
-      <h5 class="box-title">Arguments, premises,</h5>
+      <h5 class="box-title">Arguments</h5>
     </div>
 
 
@@ -492,7 +492,7 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
   <div class="box" id="def-argument-premise-conclusion">
     <div class="box-header">
       <span class="tag">Definition</span>
-      <h5 class="box-title">Arguments, premises,</h5>
+      <h5 class="box-title">Arguments</h5>
     </div>
 
 
