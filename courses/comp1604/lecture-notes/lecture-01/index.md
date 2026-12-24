@@ -297,7 +297,7 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
 
  <div class="box" id="rem-truth-table-validity-test">
     <div class="box-header">
-      <h5 class="box-title">Truth-table test for validity</h5>
+      <h5 class="box-title">Truth-table test for</h5>
     </div>
 
 
