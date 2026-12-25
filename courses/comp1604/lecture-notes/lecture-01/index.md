@@ -297,7 +297,7 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
 
  <div class="box" id="rem-truth-table-validity-test">
     <div class="box-header">
-      <h5 class="box-title">Truth-table</h5>
+      <h5 class="box-title">Truth-</h5>
     </div>
 
 
@@ -736,7 +736,7 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
   <div class="box">
     <div class="box-header">
       <span class="tag">Solution</span>
-      <h5 class="title">Truth-table check</h5>
+      <h5 class="title">Truth- check</h5>
     </div>
 
 
