@@ -1325,7 +1325,15 @@ It is instructive to verify that modus ponens is a valid argument form. Doing so
 
 
     <div class="table-wrap" aria-label="Truth table for modus tollens">
-<table>
+<style>
+/* Vertical column dividers: Modus Tollens truth table */
+
+table[data-tollens-grid="1"] th:not(:last-child),
+table[data-tollens-grid="1"] td:not(:last-child) {
+    border-right: 1px solid rgba(120, 130, 140, 0.45) !important;
+}
+</style>
+<table data-tollens-grid="1">
         <thead>
           <tr>
              <th>\(p\)</th>
