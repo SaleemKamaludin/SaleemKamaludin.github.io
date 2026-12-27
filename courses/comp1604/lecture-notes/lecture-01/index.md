@@ -1857,9 +1857,8 @@ used in deductive reasoning.
     <p>The following argument forms are valid:</p>
 <div class="math-block" aria-label="Generalization forms">
 <div class="math-col">
- <p><b>(a)</b></p>
-  <p>\(p\)</p>
-  <p style="font-weight:650;">∴ \(p \lor q\)</p>
+ <p><b style="display:inline-block; min-width:2rem;">(a)</b> \(p\)</p>
+  <p style="font-weight:650; padding-left:2rem;">∴ \(p \lor q\)</p>
   </div>
 
 
@@ -1872,9 +1871,8 @@ used in deductive reasoning.
 
 
 <div class="math-col">
- <p><b>(b)</b></p>
-   <p>\(q\)</p>
-     <p style="font-weight:650;">∴ \(p \lor q\)</p>
+ <p><b style="display:inline-block; min-width:2rem;">(b)</b> \(q\)</p>
+     <p style="font-weight:650; padding-left:2rem;">∴ \(p \lor q\)</p>
   </div>
    </div>
 
