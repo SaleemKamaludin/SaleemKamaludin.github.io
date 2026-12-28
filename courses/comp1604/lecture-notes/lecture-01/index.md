@@ -905,12 +905,14 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
  <div class="table-wrap" aria-label="Truth table for validity test">
       <!-- COMP1604-CRITICAL-ROW-COLUMN-DIVIDERS -->
 <style>
-table[data-critical-row-dividers="1"] th:nth-child(1),
-table[data-critical-row-dividers="1"] td:nth-child(1),
-table[data-critical-row-dividers="1"] th:nth-child(2),
-table[data-critical-row-dividers="1"] td:nth-child(2) {
+
+/* Separate all nine truth-table columns */
+
+table[data-critical-row-dividers="1"] th:not(:last-child),
+table[data-critical-row-dividers="1"] td:not(:last-child) {
     border-right: 1px solid #cbd5e1 !important;
 }
+
 </style>
 <table data-critical-row-dividers="1">
         <thead>
