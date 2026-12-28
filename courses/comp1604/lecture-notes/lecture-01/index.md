@@ -1206,7 +1206,7 @@ It is instructive to verify that modus ponens is a valid argument form. Doing so
     </p>
 
 
- <div class="math-block" aria-label="Modus tollens form">
+ <div class="math-block" aria-label="Modus tollens form" style="display:grid; grid-template-columns:max-content; justify-content:center; text-align:left;">
       <p style="margin:0;">\(p \to q\)</p>
       <p style="margin:0;">\(\lnot q\)</p>
       <p style="margin:0; font-weight:650;">∴ \(\lnot p\)</p>
