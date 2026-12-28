@@ -1127,7 +1127,14 @@ It is instructive to verify that modus ponens is a valid argument form. Doing so
 
 
 
-  <!-- Truth table for modus ponens -->
+  <!-- COMP1604-MODUS-PONENS-VERTICAL-LINES -->
+<style>
+#tt-modus-ponens table th:not(:last-child),
+#tt-modus-ponens table td:not(:last-child) {
+    border-right: 1px solid #cbd5e1 !important;
+}
+</style>
+<!-- Truth table for modus ponens -->
   <div class="box" id="tt-modus-ponens">
     <div class="box-header">
       <span class="tag">Truth table</span>
