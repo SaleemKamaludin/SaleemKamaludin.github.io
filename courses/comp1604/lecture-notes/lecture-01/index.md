@@ -101,7 +101,22 @@ permalink: /courses/comp1604/lecture-notes/lecture-01/
     }
   </style>
 
-  <h3 class="subhead">Valid and Invalid Arguments</h3>
+  <!-- COMP1604-LECTURE-BACK-LINK -->
+<nav aria-label="Lecture navigation" style="margin:0.75rem 0 1.5rem;">
+  <a href="/courses/comp1604/lecture-notes/"
+     style="display:inline-block;
+            padding:0.5rem 0.9rem;
+            border:1px solid rgba(128,128,128,0.4);
+            border-radius:8px;
+            color:inherit;
+            text-decoration:none;
+            font-size:0.9rem;
+            font-weight:500;">
+    &#8592; Back to Lecture Notes
+  </a>
+</nav>
+
+<h3 class="subhead">Valid and Invalid Arguments</h3>
 
 
 
