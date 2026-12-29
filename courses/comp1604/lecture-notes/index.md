@@ -6,7 +6,7 @@ permalink: /courses/comp1604/lecture-notes/
 
 # COMP 1604 — Lecture Notes
 
-This page contains the lecture notes for **COMP 1604 (Discrete Mathematics / Mathematics for Computing)**.
+This page contains the lecture notes for **COMP 1604 (Mathematics for Computing)**.
 
 ---
 
