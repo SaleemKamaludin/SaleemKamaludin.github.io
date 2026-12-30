@@ -90,12 +90,75 @@ some notation used to describe sets of numbers.
 
 </section>
 
-### Sets: Fundamental Concepts
+### Sets: Fundamental Concepts
 
-Sets constitute the language in which modern mathematics is written.  
-A *set* is a well-defined collection of distinct objects called *elements*.  
-Sets are usually denoted by capital letters, while their elements are written in braces, for example  
- \{0,1,2,3\}.
+<!-- MATH1115-SETS-MODERNIZED -->
+
+<p>
+Sets provide a basic language for describing mathematical
+objects and collections.
+</p>
+
+<section class="definition"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:.85rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Definition
+    </span>
+    <strong>Set</strong>
+  </div>
+
+  <p>
+    A <em>set</em> is a well-defined collection of distinct
+    objects, called its <em>elements</em>.
+  </p>
+
+</section>
+
+<section class="remark"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:.85rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Remark
+    </span>
+    <strong>Notation</strong>
+  </div>
+
+  <p>
+    Sets are usually denoted by capital letters such as
+    \(A\), \(B\), and \(C\). When listing their elements,
+    we enclose them in braces \(\{\ \}\).
+  </p>
+
+</section>
+
+<section class="example"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:.85rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Example
+    </span>
+    <strong>Listing the elements of a set</strong>
+  </div>
+
+  <p>Consider the set</p>
+
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  A=\{0,1,2,3\}.
+  \]
+  </div>
+
+  <p>
+    This set contains four elements: \(0\), \(1\),
+    \(2\), and \(3\). The order in which the elements
+    are listed does not matter.
+  </p>
+
+</section>
 
 ---
 
