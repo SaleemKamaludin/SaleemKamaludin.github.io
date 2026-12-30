@@ -21,25 +21,74 @@ permalink: /courses/math-1115/lecture-notes/week-1/
   src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
 
 
-### Basic Terms
+### Basic Terms
 
-Sets are the building blocks of mathematics. Before diving into formal definitions, we recall some fundamental ideas and notation.
+<!-- MATH1115-BASIC-TERMS-CARDS -->
 
-<ul style="margin-top:0.75rem; line-height:1.7;">
-  <li>The notation \( \mathbb{N} \) denotes the <em>set of natural numbers</em>.</li>
-  <li>Set-builder notation:
-    $$
-    \{\,x : x \text{ has property } P\,\}.
-    $$
-  </li>
-  <li>Example:
-    $$
-    \{\,x : x \text{ is a natural number between } 3 \text{ and } 15\,\}
-    = \{4,5,6,7,\dots,14\}.
-    $$
-  </li>
-</ul>
+<p>
+Sets are the building blocks of mathematics. We begin by recalling
+some notation used to describe sets of numbers.
+</p>
 
+<section class="definition" style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:.85rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Definition</span>
+    <strong>Natural numbers</strong>
+  </div>
+
+  <p>The symbol \( \mathbb{N} \) denotes the set of natural numbers:</p>
+
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  \mathbb{N}=\{0,1,2,3,\ldots\}.
+  \]
+  </div>
+
+</section>
+
+<section class="definition" style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:.85rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Definition</span>
+    <strong>Set-builder notation</strong>
+  </div>
+
+  <p>
+    A set may be described by specifying a property that its elements
+    satisfy. Within an understood universe, we write
+  </p>
+
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  \{\,x:x\text{ has property }P\,\}.
+  \]
+  </div>
+
+</section>
+
+<section class="example" style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:.85rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Example</span>
+    <strong>Natural numbers between 3 and 15</strong>
+  </div>
+
+  <p>
+    The natural numbers strictly between \(3\) and \(15\)
+    form the set
+  </p>
+
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  \begin{aligned}
+  \{\,x\in\mathbb{N}:3<x<15\,\}
+  &=\{4,5,6,7,\ldots,14\}.
+  \end{aligned}
+  \]
+  </div>
+
+</section>
 
 ### Sets: Fundamental Concepts
 
