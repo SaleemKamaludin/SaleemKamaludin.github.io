@@ -1,6 +1,6 @@
 ---
 layout: page
-title: TOPIC 1 — Types of Numbers
+title: Topic 1 — Types of Numbers
 math: true
 permalink: /courses/math-1115/lecture-notes/week-1/
 ---
