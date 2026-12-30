@@ -162,12 +162,77 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 ---
 
-#### Definition — Membership
+<!-- MATH1115-MEMBERSHIP-MODERNIZED -->
 
-Given a set $$A$$ and an object $$x$$:
+<section class="definition"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
 
-- The notation $$x \in A $$ means “$$x$$ is an element of $$A$$.”
-- Conversely, $$x \notin A$$ means that $$x$$ is **not** contained in $$A$$.
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Definition
+    </span>
+    <strong>Set membership</strong>
+  </div>
+
+  <p>Let \(A\) be a set and let \(x\) be an object.</p>
+
+  <div style="margin:1rem 0;">
+
+    <div style="display:flex;align-items:center;gap:1.2rem;margin-bottom:.85rem;">
+      <div style="min-width:90px;text-align:center;border:1px solid rgba(128,128,128,.18);border-radius:8px;padding:.6rem;">
+        \(x\in A\)
+      </div>
+      <div>
+        \(x\) is an element of \(A\).
+      </div>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:1.2rem;">
+      <div style="min-width:90px;text-align:center;border:1px solid rgba(128,128,128,.18);border-radius:8px;padding:.6rem;">
+        \(x\notin A\)
+      </div>
+      <div>
+        \(x\) is not an element of \(A\).
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="example"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Example
+    </span>
+    <strong>Elements of a set</strong>
+  </div>
+
+  <p>Consider the set</p>
+
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  A=\{2,4,6,8\}.
+  \]
+  </div>
+
+  <p>
+    Since \(4\) belongs to \(A\), but \(5\) does not,
+    we write
+  </p>
+
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  4\in A
+  \qquad\text{and}\qquad
+  5\notin A.
+  \]
+  </div>
+
+</section>
+
 
 ---
 
