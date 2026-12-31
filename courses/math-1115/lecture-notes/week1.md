@@ -236,13 +236,32 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 ---
 
-> **Example (notation in context):**  
->
-> $$3 \in \{1,2,3,4,5\}$$, but $$7 \notin \{1,2,3,4,5\}$$.
+<!-- MATH1115-MEMBERSHIP-CONTEXT-EXAMPLE -->
+<section class="example" style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
 
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Example</span>
+    <strong>Checking set membership</strong>
+  </div>
 
+  <p>Consider the set</p>
 
+  \[
+  A=\{1,2,3,4,5\}.
+  \]
 
+  <p>
+    Since \(3\) belongs to \(A\), whereas \(7\) does not,
+    we write
+  </p>
+
+  <div style="background:rgba(128,128,128,.06);border-radius:8px;padding:.75rem;text-align:center;margin:1rem 0;">
+    \[
+    3\in A\qquad\text{and}\qquad7\notin A.
+    \]
+  </div>
+
+</section>
 
 ### The Empty Set and Infinite Sets
 
