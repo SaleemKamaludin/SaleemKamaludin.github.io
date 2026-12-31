@@ -347,24 +347,73 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 </section>
 
-### Set-builder Notation
+### Set-builder Notation
 
-A concise way to specify large or infinite sets is *set-builder notation*:
+<!-- MATH1115-SETBUILDER-MODERNIZED -->
 
-$$
-\{\,x \mid x \text{ has property } P\,\}.
-$$
+<section class="definition"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
 
-For example:
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Definition
+    </span>
+    <strong>Set-builder notation</strong>
+  </div>
 
-$$
-\{\,x \in \mathbb{N} \mid 3 < x < 15\,\} = \{4,5,6,7,\dots,14\}.
-$$
+  <p>
+    Set-builder notation describes a set by specifying a
+    condition that its elements must satisfy. We write
+  </p>
 
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  A=\{x\in U\mid P(x)\},
+  \]
+  </div>
 
+  <p>
+    where \(U\) is the universal set under consideration
+    and \(P(x)\) is a property of \(x\).
+  </p>
 
+  <p>
+    The vertical bar \(\mid\) is read as
+    <em>"such that"</em>.
+  </p>
 
+</section>
 
+<section class="example"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Example
+    </span>
+    <strong>Natural numbers between 3 and 15</strong>
+  </div>
+
+  <p>
+    Express the set of natural numbers strictly between
+    \(3\) and \(15\) using set-builder notation.
+  </p>
+
+  <div style="background:rgba(128,128,128,.06);border-radius:8px;padding:1rem;text-align:center;margin:1rem 0;">
+  \[
+  \begin{aligned}
+  A&=\{x\in\mathbb{N}\mid 3<x<15\}\\
+   &=\{4,5,6,7,\ldots,14\}.
+  \end{aligned}
+  \]
+  </div>
+
+  <p>
+    Since both inequalities are strict, neither \(3\)
+    nor \(15\) belongs to \(A\).
+  </p>
+
+</section>
 
 ## Subsets
 
