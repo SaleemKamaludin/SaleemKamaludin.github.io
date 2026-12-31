@@ -263,22 +263,89 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 </section>
 
-### The Empty Set and Infinite Sets
+### The Empty Set and Infinite Sets
 
-The *empty set*, written $$\varnothing$$, contains no elements.  
-Some sets are *finite*, while others contain *infinitely many* elements.  
-For example:
+<!-- MATH1115-EMPTY-INFINITE-MODERNIZED -->
 
+<section class="definition"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
 
-$$\mathbb{N} = \{0,1,2,3,4,5,\dots\},$$
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Definition
+    </span>
+    <strong>The empty set</strong>
+  </div>
 
+  <p>
+    The <em>empty set</em> is the set containing no elements.
+    It is denoted by \( \varnothing \) or \( \{\} \).
+  </p>
 
-where the dots (an *ellipsis*) indicate that the list continues in the same pattern.
+  \[
+  |\varnothing|=0.
+  \]
 
+</section>
 
+<section class="definition"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
 
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Definition
+    </span>
+    <strong>Finite and infinite sets</strong>
+  </div>
 
+  <p>
+    A set is <em>finite</em> if it contains a finite number
+    of elements. A set is <em>infinite</em> if it is not finite.
+  </p>
 
+</section>
+
+<section class="example"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Example
+    </span>
+    <strong>Finite and infinite sets</strong>
+  </div>
+
+  <p>Consider the following sets:</p>
+
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  A=\{1,2,3,4,5\}
+  \]
+  </div>
+
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  \mathbb{N}=\{0,1,2,3,4,5,\ldots\}.
+  \]
+  </div>
+
+  <p>
+    The set \(A\) is finite, since it contains exactly
+    five elements. In particular, \( |A|=5 \).
+  </p>
+
+  <p>
+    The set \(\mathbb{N}\) is infinite, since the natural
+    numbers continue indefinitely.
+  </p>
+
+  <p>
+    The dots \(\ldots\), called an <em>ellipsis</em>,
+    indicate that the list continues according to the
+    same pattern.
+  </p>
+
+</section>
 
 ### Set-builder Notation
 
