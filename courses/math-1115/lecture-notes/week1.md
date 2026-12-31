@@ -415,34 +415,125 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 </section>
 
-## Subsets
+## Subsets
 
-If every element of $B$ is also an element of $A$, we write $B\subseteq A$ and say “$B$ is a subset of $A$.”
+<!-- MATH1115-SUBSETS-MODERNIZED -->
 
-If $A$ and $B$ have the same elements, then $A=B$.
+<section class="definition"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
 
-When $B\subseteq A$ and $B\neq A$ we write $B\subset A$ (a *proper* subset).
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Definition</span>
+    <strong>Subset</strong>
+  </div>
 
-So, if $A$ and $B$ are sets, then $B$ is a **proper subset** of $A$, written $B\subset A$, if and only if every element of $B$ is an element of $A$ but there is at least one element of $A$ that is not in $B$.
+  <p>
+    Let \(A\) and \(B\) be sets. We say that \(B\)
+    is a <em>subset</em> of \(A\) if every element
+    of \(B\) is also an element of \(A\).
+  </p>
 
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  B\subseteq A
+  \iff
+  \forall x\,(x\in B\Rightarrow x\in A).
+  \]
+  </div>
 
+</section>
 
-> **Example.** Let $A=\{1,2,3,4,5,6\}$ and $B=\{2,4,6\}$.  
-> Since every element of $B$ lies in $A$, we have $B\subset A$.
+<section class="definition"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
 
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Definition</span>
+    <strong>Proper subset</strong>
+  </div>
 
+  <p>
+    The set \(B\) is a <em>proper subset</em> of
+    \(A\) if \(B\subseteq A\), but \(B\ne A\).
+  </p>
 
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  B\subsetneq A
+  \iff
+  B\subseteq A\text{ and }B\ne A.
+  \]
+  </div>
 
+  <p>
+    Equivalently, every element of \(B\) belongs
+    to \(A\), but at least one element of \(A\)
+    does not belong to \(B\).
+  </p>
 
-> **Example.** Consider the sets $X=\{a,b,c,d\}$ and $Y=\{a,b,c,d\}$.  
- Since $X=Y$, we have that $Y\subseteq X$, but not $Y\subset X$.  
- Therefore, $Y$ is a subset of $X$, but not a **proper** subset.
- $$
- Y \subseteq X \quad \text{but} \quad Y \not\subset X.
- $$
+</section>
 
+<section class="remark"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
 
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Remark</span>
+    <strong>Equality of sets</strong>
+  </div>
 
+  <p>
+    Two sets are equal if and only if they contain
+    exactly the same elements. Thus,
+  </p>
+
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  A=B
+  \iff
+  A\subseteq B\text{ and }B\subseteq A.
+  \]
+  </div>
+
+</section>
+
+<section class="example"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Example</span>
+    <strong>Identifying subsets</strong>
+  </div>
+
+  <p>Consider the sets</p>
+
+  <div style="text-align:center;margin:1rem 0;">
+  \[
+  \begin{aligned}
+  A&=\{1,2,3,4\},\\
+  B&=\{1,3\},\\
+  C&=\{1,2,3,4\},\\
+  D&=\{1,5\}.
+  \end{aligned}
+  \]
+  </div>
+
+  <p>We observe that:</p>
+
+  <ol style="padding-left:1.5rem;">
+    <li>
+      \(B\subsetneq A\), since every element
+      of \(B\) belongs to \(A\), but \(B\ne A\).
+    </li>
+    <li>
+      \(C=A\), since both sets contain exactly
+      the same elements.
+    </li>
+    <li>
+      \(D\not\subseteq A\), since
+      \(5\in D\) but \(5\notin A\).
+    </li>
+  </ol>
+
+</section>
 
 ## Set Operations
 
