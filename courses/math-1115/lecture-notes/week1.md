@@ -797,7 +797,48 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 ## The Number Systems {#sec-number-systems}
 
-Numbers encountered in calculus and the physical sciences are organised into nested sets, each extending the previous to include new objects.
+<!-- MATH1115-NUMBER-HIERARCHY-REMARK -->
+
+<p>
+Numbers used in mathematics form an expanding hierarchy.
+Each larger number system contains the previous one and
+introduces additional kinds of numbers.
+</p>
+
+<section class="remark"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Remark
+    </span>
+    <strong>Hierarchy of number systems</strong>
+  </div>
+
+  <p>
+    The familiar number systems are related by
+  </p>
+
+  <div style="background:rgba(128,128,128,.06);border-radius:8px;padding:1rem;margin:1rem 0;text-align:center;overflow-x:auto;">
+
+  \[
+  \mathbb{N}\subsetneq\mathbb{Z}
+  \subsetneq\mathbb{Q}
+  \subsetneq\mathbb{R}
+  \subsetneq\mathbb{C}.
+  \]
+
+  </div>
+
+  <p>
+    Here, \(\mathbb{N}=\{0,1,2,\ldots\}\), and
+    the symbol \(\subsetneq\) denotes a
+    <em>proper subset</em>. Thus, each number
+    system is contained in the next, but the
+    reverse inclusion does not hold.
+  </p>
+
+</section>
 
 ### Natural Numbers $\mathbb{N}$
 
