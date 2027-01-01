@@ -684,38 +684,116 @@ Let \(A\) and \(B\) be subsets of a universal set \(U\).
 
 ## Venn Diagrams
 
-Venn diagrams visualize relationships among sets. In the plane, sets are represented by regions (often circles) inside a rectangle indicating the universal set.
+<!-- MATH1115-VENN-MODERNIZED -->
 
-<!-- Inline SVG (works on GitHub Pages) -->
-<figure>
-  <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="vennTitle vennDesc">
-    <title id="vennTitle">Venn diagram of sets A and B inside universal set U</title>
-    <desc id="vennDesc">U = {1,2,3,...,10}. A ∩ B = {5,6}. Left-only: 2,3,4. Right-only: 7,9,10.</desc>
+<section class="definition"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
 
-    <!-- Universal set rectangle -->
-    <rect x="20" y="20" width="760" height="360" fill="none" stroke="black" stroke-width="3"/>
-    <text x="28" y="40" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="16">U = {1,2,3,…,10}</text>
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Definition</span>
+    <strong>Venn diagram</strong>
+  </div>
 
-    <!-- Circles A and B -->
-    <circle cx="320" cy="200" r="130" fill="none" stroke="black" stroke-width="3"/>
-    <circle cx="480" cy="200" r="130" fill="none" stroke="black" stroke-width="3"/>
+  <p>
+    A <em>Venn diagram</em> represents sets as regions
+    in a plane. The universal set is represented by a
+    rectangle, while its subsets are commonly represented
+    by overlapping circles.
+  </p>
 
-    <!-- Labels A and B -->
-    <text x="300" y="70" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="18">A</text>
-    <text x="480" y="70" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="18">B</text>
+</section>
 
-    <!-- Elements -->
-    <!-- A only -->
-    <text x="250" y="210" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="18">2, 3, 4</text>
-    <!-- Intersection -->
-    <text x="390" y="210" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="18">5, 6</text>
-    <!-- B only -->
-    <text x="540" y="210" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="18">7, 9, 10</text>
-  </svg>
-  <figcaption style="font-size: 0.95rem; margin-top: 0.5rem;">
-    A Venn diagram of sets $A$ and $B$ with $A \cap B = \{5,6\}$.
-  </figcaption>
-</figure>
+<section class="example"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Example</span>
+    <strong>Representing two sets</strong>
+  </div>
+
+  <p>Let</p>
+
+  \[
+  \begin{aligned}
+  U&=\{1,2,\ldots,10\},\\
+  A&=\{2,3,4,5,6\},\\
+  B&=\{5,6,7,9,10\}.
+  \end{aligned}
+  \]
+
+  <p>
+    The following Venn diagram shows the distribution
+    of elements among the two sets.
+  </p>
+
+  <div style="max-width:760px;margin:1.25rem auto;">
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         viewBox="0 0 760 400"
+         role="img"
+         aria-label="Two-set Venn diagram with elements 1 and 8 outside both circles"
+         style="width:100%;height:auto;display:block;">
+
+      <rect x="20" y="25" width="720" height="350"
+            rx="8" fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-opacity=".6"/>
+
+      <circle cx="310" cy="218" r="130"
+              fill="#3b82f6"
+              fill-opacity=".08"
+              stroke="#4889d5"
+              stroke-width="2.5"/>
+
+      <circle cx="464" cy="218" r="130"
+              fill="#10b981"
+              fill-opacity=".08"
+              stroke="#2ca883"
+              stroke-width="2.5"/>
+
+      <g font-family="Arial, sans-serif"
+         fill="currentColor" text-anchor="middle">
+
+        <text x="135" y="58" font-size="19">
+          U = {1, 2, ..., 10}
+        </text>
+
+        <text x="302" y="80" font-size="22">A</text>
+        <text x="472" y="80" font-size="22">B</text>
+
+        <text x="252" y="224" font-size="22">2, 3, 4</text>
+        <text x="387" y="224" font-size="22">5, 6</text>
+        <text x="525" y="224" font-size="22">7, 9, 10</text>
+
+        <text x="105" y="300" font-size="22">1, 8</text>
+
+      </g>
+    </svg>
+
+  </div>
+
+  <p>From the diagram, we obtain</p>
+
+  <div style="background:rgba(128,128,128,.06);border-radius:8px;padding:1rem;margin:1rem 0;">
+
+  \[
+  \begin{aligned}
+  A\cap B&=\{5,6\},\\[6pt]
+  A\setminus B&=\{2,3,4\},\\[6pt]
+  B\setminus A&=\{7,9,10\},\\[6pt]
+  U\setminus(A\cup B)&=\{1,8\}.
+  \end{aligned}
+  \]
+
+  </div>
+
+  <p>
+    Notice that \(1\) and \(8\) belong to the universal
+    set but are outside both circles.
+  </p>
+
+</section>
 
 ## The Number Systems {#sec-number-systems}
 
