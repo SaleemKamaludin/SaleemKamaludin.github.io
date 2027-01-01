@@ -840,71 +840,276 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 </section>
 
-### Natural Numbers $\mathbb{N}$
+<!-- MATH1115-NUMBER-SYSTEMS-CARDS -->
 
-The natural numbers model counting:
-$$
-\mathbb{N} = \{0,1,2,3,\dots\}.
-$$
+<style>
+#math1115-number-systems-detail .ns-card {
+    border: 1px solid rgba(128,128,128,.25);
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    margin: 1.25rem 0;
+}
 
-### Integers $\mathbb{Z}$
+#math1115-number-systems-detail .ns-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .65rem;
+    margin-bottom: 1rem;
+}
 
-Adding negative counterparts yields
-$$
-\mathbb{Z} = \{\dots,-3,-2,-1,0,1,2,3,\dots\}.
-$$
+#math1115-number-systems-detail .ns-label {
+    border: 1px solid rgba(128,128,128,.3);
+    border-radius: 20px;
+    padding: .2rem .65rem;
+    font-size: .8rem;
+}
 
-### Rational Numbers $\mathbb{Q}$
+#math1115-number-systems-detail .ns-math {
+    background: rgba(128,128,128,.06);
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    overflow-x: auto;
+}
+</style>
 
-A *rational* number is a ratio of integers:
-$$
-\mathbb{Q} = \left\{\,\frac{p}{q}\,\Bigm|\, p,q\in\mathbb{Z},\; q\neq 0\right\}.
-$$
-Because any integer $n$ can be written as $n=\dfrac{n}{1}$, we have $\mathbb{Z}\subset \mathbb{Q}$.
+<div id="math1115-number-systems-detail">
 
+<!-- NATURAL NUMBERS -->
 
-### Irrational Numbers
+<section class="ns-card definition">
 
-A real number is *irrational* if it is not rational, e.g. $\pi,\ e,\ \sqrt{2}$.
-In decimal form, rationals terminate or eventually repeat, whereas irrationals are non-terminating and non-repeating.
+  <div class="ns-header">
+    <span class="ns-label">Definition</span>
+    <strong>Natural numbers \(\mathbb{N}\)</strong>
+  </div>
 
-### Real Numbers $\mathbb{R}$
+  <p>
+    In these notes, the natural numbers consist of
+    zero and the positive integers.
+  </p>
 
-Placing all rationals and irrationals onto the continuous number line gives the real numbers:
-$$
-\mathbb{R} = \mathbb{Q} \cup (\mathbb{R}\setminus \mathbb{Q}).
-$$
+  <div class="ns-math">
+  \[
+  \mathbb{N}=\{0,1,2,3,\ldots\}.
+  \]
+  </div>
 
+  <p>
+    The natural numbers are used for counting and
+    describing nonnegative whole-number quantities.
+  </p>
 
-### Complex Numbers $\mathbb{C}$
+</section>
 
-To solve equations like $x^2=-1$ we introduce the imaginary unit $i$ with $i^2=-1$.  
-The complex numbers are
-$$
-\mathbb{C} = \{\,p+qi \mid p,q\in\mathbb{R}\}.
-$$
-When $q=0$ a complex number reduces to a real one, so $\mathbb{R}\subset \mathbb{C}$.
+<!-- INTEGERS -->
 
-> **Example.** Let $z = 3 - 4i$. This is a complex number where the real part is $3$ and the imaginary part is $-4$.
->
-> We can write it in the form $z = p + qi$ with $p = 3$ and $q = -4$.
->
-> Note that since $q \ne 0$, $z$ is not a real number but a genuine complex number.
+<section class="ns-card definition">
 
+  <div class="ns-header">
+    <span class="ns-label">Definition</span>
+    <strong>Integers \(\mathbb{Z}\)</strong>
+  </div>
 
+  <p>
+    The integers consist of the natural numbers
+    and their negative counterparts.
+  </p>
 
+  <div class="ns-math">
+  \[
+  \mathbb{Z}
+  =
+  \{\ldots,-3,-2,-1,0,1,2,3,\ldots\}.
+  \]
+  </div>
 
+  <p>
+    Every natural number is an integer, but not
+    every integer is a natural number. Thus,
+    \(\mathbb{N}\subsetneq\mathbb{Z}\).
+  </p>
 
+</section>
 
+<!-- RATIONAL NUMBERS -->
 
+<section class="ns-card definition">
 
+  <div class="ns-header">
+    <span class="ns-label">Definition</span>
+    <strong>Rational numbers \(\mathbb{Q}\)</strong>
+  </div>
 
+  <p>
+    A <em>rational number</em> is a number that
+    can be expressed as a ratio of two integers,
+    with a nonzero denominator.
+  </p>
 
+  <div class="ns-math">
+  \[
+  \mathbb{Q}
+  =
+  \left\{
+  \frac{a}{b}
+  \;\middle|\;
+  a,b\in\mathbb{Z},\ b\ne0
+  \right\}.
+  \]
+  </div>
 
+  <p>For example,</p>
 
+  \[
+  -\frac78\in\mathbb{Q},
+  \qquad
+  3=\frac31\in\mathbb{Q}.
+  \]
 
+  <p>
+    Since every integer \(n\) can be written as
+    \(n=\frac{n}{1}\), we have
+    \(\mathbb{Z}\subsetneq\mathbb{Q}\).
+  </p>
 
+</section>
 
+<!-- IRRATIONAL NUMBERS -->
+
+<section class="ns-card definition">
+
+  <div class="ns-header">
+    <span class="ns-label">Definition</span>
+    <strong>Irrational numbers</strong>
+  </div>
+
+  <p>
+    An <em>irrational number</em> is a real number
+    that cannot be expressed as a ratio of two integers.
+  </p>
+
+  <div class="ns-math">
+  \[
+  \text{Irrational numbers}
+  =
+  \mathbb{R}\setminus\mathbb{Q}.
+  \]
+  </div>
+
+  <p>Examples include</p>
+
+  \[
+  \sqrt2,\qquad \pi,\qquad e.
+  \]
+
+  <p>
+    A rational number has a decimal expansion that
+    terminates or eventually repeats. An irrational
+    number has a decimal expansion that neither
+    terminates nor eventually repeats.
+  </p>
+
+</section>
+
+<!-- REAL NUMBERS -->
+
+<section class="ns-card definition">
+
+  <div class="ns-header">
+    <span class="ns-label">Definition</span>
+    <strong>Real numbers \(\mathbb{R}\)</strong>
+  </div>
+
+  <p>
+    The real numbers consist of all rational and
+    irrational numbers. Every real number
+    corresponds to a point on the number line.
+  </p>
+
+  <div class="ns-math">
+  \[
+  \mathbb{R}
+  =
+  \mathbb{Q}\cup
+  (\mathbb{R}\setminus\mathbb{Q}).
+  \]
+  </div>
+
+  <p>
+    For example, both \(\frac58\) and \(\sqrt2\)
+    belong to \(\mathbb{R}\).
+  </p>
+
+</section>
+
+<!-- COMPLEX NUMBERS -->
+
+<section class="ns-card definition">
+
+  <div class="ns-header">
+    <span class="ns-label">Definition</span>
+    <strong>Complex numbers \(\mathbb{C}\)</strong>
+  </div>
+
+  <p>
+    A <em>complex number</em> is a number of the
+    form \(a+bi\), where \(a,b\in\mathbb{R}\) and
+    \(i\) is the imaginary unit satisfying
+    \(i^2=-1\).
+  </p>
+
+  <div class="ns-math">
+  \[
+  \mathbb{C}
+  =
+  \{a+bi:a,b\in\mathbb{R}\}.
+  \]
+  </div>
+
+  <p>
+    When \(b=0\), the complex number \(a+bi\)
+    reduces to the real number \(a\).
+    Consequently, \(\mathbb{R}\subsetneq\mathbb{C}\).
+  </p>
+
+</section>
+
+<!-- COMPLEX NUMBER EXAMPLE -->
+
+<section class="ns-card example">
+
+  <div class="ns-header">
+    <span class="ns-label">Example</span>
+    <strong>Real and imaginary parts</strong>
+  </div>
+
+  <p>Consider the complex number</p>
+
+  \[
+  z=3-4i.
+  \]
+
+  <p>Its real and imaginary parts are</p>
+
+  <div class="ns-math">
+  \[
+  \operatorname{Re}(z)=3,
+  \qquad
+  \operatorname{Im}(z)=-4.
+  \]
+  </div>
+
+  <p>
+    Since the imaginary part is nonzero,
+    \(z\notin\mathbb{R}\), although
+    \(z\in\mathbb{C}\).
+  </p>
+
+</section>
+
+</div>
 
 ## Density of Rational and Irrational Numbers
 
