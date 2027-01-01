@@ -535,14 +535,152 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 </section>
 
-## Set Operations
+## Set Operations
 
-Given sets $A$ and $B$ inside a universal set $U$:
+<!-- MATH1115-SET-OPERATIONS-MODERNIZED -->
 
-- $A \cup B$ (*union*) contains elements in $A$ **or** $B$.
-- $A \cap B$ (*intersection*) contains elements common to both.
-- $A \setminus B$ (*relative complement*) comprises elements in $A$ but not in $B$.
+<style>
+#math1115-setops .concept-card {
+    border: 1px solid rgba(128,128,128,.25);
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    margin: 1.25rem 0;
+}
 
+#math1115-setops .concept-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .65rem;
+    margin-bottom: 1rem;
+}
+
+#math1115-setops .concept-label {
+    border: 1px solid rgba(128,128,128,.3);
+    border-radius: 20px;
+    padding: .2rem .65rem;
+    font-size: .8rem;
+}
+
+#math1115-setops .math-box {
+    background: rgba(128,128,128,.06);
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+</style>
+
+<div id="math1115-setops">
+
+<p>
+Let \(A\) and \(B\) be subsets of a universal set \(U\).
+</p>
+
+<section class="concept-card definition">
+
+  <div class="concept-header">
+    <span class="concept-label">Definition</span>
+    <strong>Union of sets</strong>
+  </div>
+
+  <p>
+    The <em>union</em> of \(A\) and \(B\) consists of
+    all elements that belong to \(A\), to \(B\), or to both.
+  </p>
+
+  <div class="math-box">
+  \[
+  A\cup B
+  =
+  \{x\in U:x\in A\text{ or }x\in B\}.
+  \]
+  </div>
+
+</section>
+
+<section class="concept-card definition">
+
+  <div class="concept-header">
+    <span class="concept-label">Definition</span>
+    <strong>Intersection of sets</strong>
+  </div>
+
+  <p>
+    The <em>intersection</em> of \(A\) and \(B\)
+    consists of all elements common to both sets.
+  </p>
+
+  <div class="math-box">
+  \[
+  A\cap B
+  =
+  \{x\in U:x\in A\text{ and }x\in B\}.
+  \]
+  </div>
+
+</section>
+
+<section class="concept-card definition">
+
+  <div class="concept-header">
+    <span class="concept-label">Definition</span>
+    <strong>Difference of sets</strong>
+  </div>
+
+  <p>
+    The <em>difference</em> of \(A\) and \(B\),
+    written \(A\setminus B\), consists of the
+    elements of \(A\) that do not belong to \(B\).
+  </p>
+
+  <div class="math-box">
+  \[
+  A\setminus B
+  =
+  \{x\in U:x\in A\text{ and }x\notin B\}.
+  \]
+  </div>
+
+</section>
+
+<section class="concept-card example">
+
+  <div class="concept-header">
+    <span class="concept-label">Example</span>
+    <strong>Finding unions, intersections and differences</strong>
+  </div>
+
+  <p>Let</p>
+
+  \[
+  A=\{1,2,4,6\},
+  \qquad
+  B=\{2,3,6,7\}.
+  \]
+
+  <p>Then</p>
+
+  <div class="math-box">
+  \[
+  \begin{aligned}
+  A\cup B
+    &=\{1,2,3,4,6,7\},\\[6pt]
+  A\cap B
+    &=\{2,6\},\\[6pt]
+  A\setminus B
+    &=\{1,4\}.
+  \end{aligned}
+  \]
+  </div>
+
+  <p>
+    Notice that \(A\setminus B\) contains only
+    the elements belonging to \(A\) but not to \(B\).
+  </p>
+
+</section>
+
+</div>
 
 ## Venn Diagrams
 
