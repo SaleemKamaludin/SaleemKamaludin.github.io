@@ -1217,19 +1217,92 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 </section>
 
-> ## Decimal Representations
+## Decimal Representations
 
-Every real number has a (possibly infinite) decimal expansion.
-Rationals correspond to terminating or eventually repeating decimals, e.g.
-$$
-\frac{3}{8}=0.375,\qquad
-\frac{2}{3}=0.\overline{6},
-$$
-while irrationals yield non-terminating, non-repeating strings such as
-$$
-\pi=3.141592653\ldots
-$$
+<!-- MATH1115-DECIMALS-MODERNIZED -->
 
+<section class="definition"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Definition</span>
+    <strong>Decimal expansions</strong>
+  </div>
+
+  <p>
+    Every real number has a decimal expansion.
+    Its form helps us distinguish rational numbers
+    from irrational numbers.
+  </p>
+
+  <p>
+    A real number is <em>rational</em> if and only if
+    its decimal expansion terminates or eventually repeats.
+  </p>
+
+  <p>
+    An <em>irrational</em> number has a decimal expansion
+    that neither terminates nor eventually repeats.
+  </p>
+
+</section>
+
+<section class="example"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Example</span>
+    <strong>Types of decimal expansions</strong>
+  </div>
+
+  <p><strong>(a) Terminating decimal</strong></p>
+
+  <div style="background:rgba(128,128,128,.06);border-radius:8px;padding:.75rem;margin:.75rem 0;">
+  \[
+  \frac{3}{8}=0.375
+  \]
+  </div>
+
+  <p>
+    This decimal terminates after three decimal places.
+    Therefore, it represents a rational number.
+  </p>
+
+  <hr style="border:0;border-top:1px solid rgba(128,128,128,.2);margin:1.25rem 0;">
+
+  <p><strong>(b) Repeating decimal</strong></p>
+
+  <div style="background:rgba(128,128,128,.06);border-radius:8px;padding:.75rem;margin:.75rem 0;">
+  \[
+  \frac{2}{3}=0.\overline{6}=0.666\ldots
+  \]
+  </div>
+
+  <p>
+    The bar above \(6\) indicates that the digit
+    repeats indefinitely. Hence, this is also
+    a rational number.
+  </p>
+
+  <hr style="border:0;border-top:1px solid rgba(128,128,128,.2);margin:1.25rem 0;">
+
+  <p>
+    <strong>(c) Non-terminating, non-repeating decimal</strong>
+  </p>
+
+  <div style="background:rgba(128,128,128,.06);border-radius:8px;padding:.75rem;margin:.75rem 0;">
+  \[
+  \pi=3.1415926535\ldots
+  \]
+  </div>
+
+  <p>
+    The digits continue indefinitely without an
+    eventually repeating pattern. Therefore,
+    \(\pi\) is irrational.
+  </p>
+
+</section>
 
 ## Classification Exercise
 
