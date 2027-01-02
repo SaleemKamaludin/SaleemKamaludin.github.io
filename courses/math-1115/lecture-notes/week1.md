@@ -1304,43 +1304,170 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 </section>
 
-## Classification Exercise
+## Classification Exercise
 
-Determine the most specific set(s) to which each number belongs.
+<!-- MATH1115-CLASSIFICATION-MODERNIZED -->
+
+<section class="exercise"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Exercise
+    </span>
+    <strong>Classifying numbers</strong>
+  </div>
+
+  <p>
+    For each number below, identify the smallest number
+    system to which it belongs. Then list all the
+    number systems containing it.
+  </p>
+
+  <ol type="a" style="padding-left:1.8rem;line-height:2.1;">
+    <li>\(18\)</li>
+    <li>\(-\sqrt{144}\)</li>
+    <li>\(3i\)</li>
+    <li>\(-\dfrac{7}{8}\)</li>
+    <li>\(-137\)</li>
+  </ol>
+
+</section>
+
+<section class="solution"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Solution
+    </span>
+    <strong>Classification of the numbers</strong>
+  </div>
+
+  <p>
+    The smallest number system containing each number,
+    together with all applicable number systems, is
+    given below.
+  </p>
+
+  <div style="overflow-x:auto;margin:1rem 0;">
+
+    <table style="width:100%;min-width:580px;border-collapse:collapse;text-align:left;">
+
+      <thead>
+        <tr style="background:rgba(128,128,128,.07);">
+          <th style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            Number
+          </th>
+          <th style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            Smallest set
+          </th>
+          <th style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            All applicable sets
+          </th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(18\)
+          </td>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(\mathbb{N}\)
+          </td>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(\mathbb{N},\mathbb{Z},\mathbb{Q},\mathbb{R},\mathbb{C}\)
+          </td>
+        </tr>
+
+        <tr>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(-\sqrt{144}\)
+          </td>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(\mathbb{Z}\)
+          </td>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(\mathbb{Z},\mathbb{Q},\mathbb{R},\mathbb{C}\)
+          </td>
+        </tr>
+
+        <tr>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(3i\)
+          </td>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(\mathbb{C}\)
+          </td>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(\mathbb{C}\)
+          </td>
+        </tr>
+
+        <tr>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(-\dfrac{7}{8}\)
+          </td>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(\mathbb{Q}\)
+          </td>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(\mathbb{Q},\mathbb{R},\mathbb{C}\)
+          </td>
+        </tr>
+
+        <tr>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(-137\)
+          </td>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(\mathbb{Z}\)
+          </td>
+          <td style="border:1px solid rgba(128,128,128,.25);padding:.8rem;">
+            \(\mathbb{Z},\mathbb{Q},\mathbb{R},\mathbb{C}\)
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <p>
+    Recall that
+    \(\mathbb{N}\subsetneq\mathbb{Z}\subsetneq
+    \mathbb{Q}\subsetneq\mathbb{R}\subsetneq\mathbb{C}\).
+  </p>
+
+</section>
+
+<section class="remark"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">
+      Remark
+    </span>
+    <strong>Two useful observations</strong>
+  </div>
+
+  <p>
+    Since \(-\sqrt{144}=-12\), it is an integer,
+    not an irrational number.
+  </p>
+
+  <p>
+    The number \(3i\) is purely imaginary.
+    Although its real part is zero, its imaginary
+    part is nonzero. Thus,
+    \(3i\in\mathbb{C}\setminus\mathbb{R}\).
+  </p>
+
+</section>
 
 
-<table style="border-collapse:collapse; width:100%;">
-  <thead>
-    <tr>
-      <th style="border:1px solid #ccc; padding:6px;">Number</th>
-      <th style="border:1px solid #ccc; padding:6px;">Classification</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="border:1px solid #ccc; padding:6px;">$18$</td>
-      <td style="border:1px solid #ccc; padding:6px;">$\mathbb{N},\ \mathbb{Z},\ \mathbb{Q},\ \mathbb{R},\ \mathbb{C}$</td>
-    </tr>
-    <tr>
-      <td style="border:1px solid #ccc; padding:6px;">$-\sqrt{144}$</td>
-      <td style="border:1px solid #ccc; padding:6px;">$\mathbb{Z},\ \mathbb{Q},\ \mathbb{R},\ \mathbb{C}$</td>
-    </tr>
-    <tr>
-      <td style="border:1px solid #ccc; padding:6px;">$3i$</td>
-      <td style="border:1px solid #ccc; padding:6px;">$\mathbb{C}\setminus \mathbb{R}$</td>
-    </tr>
-    <tr>
-      <td style="border:1px solid #ccc; padding:6px;">$-\dfrac{7}{8}$</td>
-      <td style="border:1px solid #ccc; padding:6px;">$\mathbb{Q},\ \mathbb{R},\ \mathbb{C}$</td>
-    </tr>
-    <tr>
-      <td style="border:1px solid #ccc; padding:6px;">$-137$</td>
-      <td style="border:1px solid #ccc; padding:6px;">$\mathbb{Z},\ \mathbb{Q},\ \mathbb{R},\ \mathbb{C}$</td>
-    </tr>
-  </tbody>
-</table>
-
-> *Remark.* Although $3i$ is complex, its real part is zero, so it is *purely imaginary*.  
-> All other numbers in the table are real; among these, only $18$ lies in $\mathbb{N}$.
 
 
