@@ -21,13 +21,32 @@ permalink: /courses/math-1115/lecture-notes/week-1/
   src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
 
 
-### Basic Terms
+<!-- MATH1115-TOPIC-INTRO-MODERNIZED -->
+
+<div style="border-left:3px solid #64748b;
+            background:rgba(128,128,128,.05);
+            border-radius:0 8px 8px 0;
+            padding:.9rem 1.1rem;
+            margin:1rem 0 1.8rem;">
+
+  <p style="margin:0 0 .5rem;">
+    <strong>From sets to number systems</strong>
+  </p>
+
+  <p style="margin:0;">
+    We begin with the language of sets and use it to
+    describe and classify natural, integer, rational,
+    irrational, real, and complex numbers.
+  </p>
+
+</div>
+
+### Sets and Notation
 
 <!-- MATH1115-BASIC-TERMS-CARDS -->
 
 <p>
-Sets are the building blocks of mathematics. We begin by recalling
-some notation used to describe sets of numbers.
+We first establish the notation used to describe sets and their elements.
 </p>
 
 <section class="definition" style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0;">
