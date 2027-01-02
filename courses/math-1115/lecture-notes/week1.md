@@ -1113,25 +1113,110 @@ style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.
 
 ## Density of Rational and Irrational Numbers
 
-> **Definition.** A subset $S \subset \mathbb{R}$ is *dense* in $\mathbb{R}$ if every open interval contains an element of $S$. *(Not tested)*
+<!-- MATH1115-DENSITY-MODERNIZED -->
 
-Both $\mathbb{Q}$ and $\mathbb{R}\setminus \mathbb{Q}$ are dense in $\mathbb{R}$.  
-Intuitively, no matter how closely two real numbers are chosen, one can find a rational, and also an irrational, between them.
+<section class="definition"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
 
-As a consequence, the rationals, though *countable*, are interwoven throughout the continuum of real numbers.
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Definition</span>
+    <strong>Dense subset of the real numbers</strong>
+  </div>
 
+  <p>
+    A set \(S\subseteq\mathbb{R}\) is
+    <em>dense in</em> \(\mathbb{R}\) if every
+    nonempty open interval contains an element of \(S\).
+  </p>
 
+  <p>
+    Equivalently, for any real numbers \(a<b\),
+    there exists \(s\in S\) such that
+  </p>
 
+  <div style="background:rgba(128,128,128,.06);border-radius:8px;padding:1rem;margin:1rem 0;">
+  \[
+  a<s<b.
+  \]
+  </div>
 
+  <p style="font-size:.85rem;opacity:.7;">
+    Not tested — included for understanding.
+  </p>
 
-> **Example.** Let $a=1.2$ and $b=1.3$. Then $1.25$ is a rational number that lies between $a$ and $b$.
->
-> This shows that between any two real numbers, there exists at least one rational number.
+</section>
 
-> **Example.** Let $a=-2$ and $b=-1.5$. The number $-1.75$ is a rational number that lies between $a$ and $b$.
->
-> Hence, even between two negative real numbers, we can always find a rational number.
->
+<section class="remark"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Remark</span>
+    <strong>Density of rational and irrational numbers</strong>
+  </div>
+
+  <p>
+    Both the rational numbers \(\mathbb{Q}\) and
+    the irrational numbers
+    \(\mathbb{R}\setminus\mathbb{Q}\)
+    are dense in \(\mathbb{R}\).
+  </p>
+
+  <p>
+    Therefore, between any two distinct real numbers
+    there exists at least one rational number and
+    at least one irrational number.
+  </p>
+
+  <p>
+    Although the rational numbers form a countable set,
+    they are distributed densely throughout the
+    real number line.
+  </p>
+
+</section>
+
+<section class="example"
+style="border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1rem 1.15rem;margin:1.25rem 0;">
+
+  <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <span style="border:1px solid rgba(128,128,128,.3);border-radius:20px;padding:.2rem .65rem;font-size:.8rem;">Example</span>
+    <strong>Numbers between two real numbers</strong>
+  </div>
+
+  <p>
+    The following examples illustrate how rational
+    and irrational numbers can lie between two
+    given real numbers.
+  </p>
+
+  <p><strong>(a)</strong> Between \(1.2\) and \(1.3\),
+  the rational number \(1.25\) satisfies</p>
+
+  \[
+  1.2<1.25<1.3.
+  \]
+
+  <p><strong>(b)</strong> Between \(-2\) and \(-1.5\),
+  the rational number \(-1.75\) satisfies</p>
+
+  \[
+  -2<-1.75<-1.5.
+  \]
+
+  <p><strong>(c)</strong> Between \(1\) and \(2\),
+  the irrational number \(\sqrt{2}\) satisfies</p>
+
+  \[
+  1<\sqrt{2}<2.
+  \]
+
+  <p>
+    These examples illustrate the density of rational
+    and irrational numbers in the real numbers.
+  </p>
+
+</section>
+
 > ## Decimal Representations
 
 Every real number has a (possibly infinite) decimal expansion.
